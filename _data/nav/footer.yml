@@ -1,0 +1,11 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Project
+    items:
+      - {title: Install, url: /install/}
+      - {title: Releases, url: /releases/}
+      - {title: Sponsors, url: /sponsors/}
+  - title: Source
+    items:
+      - {title: Theme on GitHub, url: "https://github.com/modootoday/jekyll-theme-modootoday"}
+copyright: © Example Toolkit contributors
