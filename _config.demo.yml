@@ -7,7 +7,7 @@ baseurl: /jekyll-theme-modootoday-oss-starter
 modootoday:
   showcase:
     enabled: true
-    style: pill
+    style: bar
     starter: oss
     docs_url: https://modootoday.github.io/jekyll-theme-modootoday/
     use_url: https://github.com/modootoday/jekyll-theme-modootoday-oss-starter/generate

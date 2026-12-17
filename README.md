@@ -14,7 +14,7 @@ Live demo: <https://modootoday.github.io/jekyll-theme-modootoday-oss-starter/>
 
 ## The live demo
 
-The demo is this repository's own Pages site. Its build merges `_config.demo.yml` into `_config.yml`, which adds a showcase pill linking to the theme's documentation and marks every page `noindex`. The workflow does this only when the repository is `modootoday/jekyll-theme-modootoday-oss-starter`, so a repository created from this template, or a fork, builds the site without it. You can delete `_config.demo.yml` and the workflow's two demo steps.
+The demo is this repository's own Pages site. Its build merges `_config.demo.yml` into `_config.yml`, which adds a showcase bar linking to the theme's documentation and marks every page `noindex`. The workflow does this only when the repository is `modootoday/jekyll-theme-modootoday-oss-starter`, so a repository created from this template, or a fork, builds the site without it. You can delete `_config.demo.yml` and the workflow's two demo steps.
 
 ## Stack
 
