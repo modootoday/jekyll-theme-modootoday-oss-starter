@@ -2,6 +2,12 @@
 title: Example Toolkit
 description: Example Toolkit is a small open source command line tool that checks a folder of Markdown files for broken links and missing images.
 layout: home
+schema: {type: SoftwareApplication}
+app_category: DeveloperApplication
+os: "Linux, macOS, Windows"
+version: "1.2.0"
+price: 0
+currency: USD
 hero:
   title: Check every link before you publish
   text: Example Toolkit reads a folder of Markdown files and lists the links and images that would break, in a second.
