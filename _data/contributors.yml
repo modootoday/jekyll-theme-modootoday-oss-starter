@@ -1,0 +1,9 @@
+figures:
+  stars: 420
+  forks: 58
+  license: MIT
+  release: "1.2.0"
+contributors:
+  - {name: "Ada Example", role: "Maintainer"}
+  - {name: "Sam Sample", role: "Docs and checks"}
+  - {name: "Mina Demo", role: "Packaging"}
