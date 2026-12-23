@@ -15,5 +15,11 @@ modootoday:
   favicon: brand
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Toolkit, an open source project site with install steps, releases and sponsors", width: 1200, height: 630}
+  versions:
+    current: "1.2"
+    switcher: header
+    list:
+      - {id: "1.2", label: "v1.2", path: "/", status: current}
+      - {id: "1.0", label: "v1.0", path: "/v1/", status: eol}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
