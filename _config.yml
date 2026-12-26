@@ -8,12 +8,13 @@ sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); 
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 exclude: [Gemfile, Gemfile.lock, README.md]
+include: [.well-known]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: terminal
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
-  search: {palette: true}
+  search: {palette: true, hybrid: true}
   page_actions: {open_in: [claude, chatgpt]}
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Toolkit, an open source project site with install steps, releases and sponsors", width: 1200, height: 630}
