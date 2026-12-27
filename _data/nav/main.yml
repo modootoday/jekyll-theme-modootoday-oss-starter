@@ -1,4 +1,6 @@
 - {title: Home, url: /}
 - {title: Install, url: /install/}
+- {title: Architecture, url: /architecture/}
 - {title: Releases, url: /releases/}
 - {title: Sponsors, url: /sponsors/}
+- {title: Contributors, url: /contributors/}

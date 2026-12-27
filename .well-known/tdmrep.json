@@ -1,0 +1,6 @@
+---
+layout: tdmrep
+permalink: /.well-known/tdmrep.json
+location: "/"
+tdm_reservation: 1
+---

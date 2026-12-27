@@ -3,9 +3,16 @@ columns:
   - title: Project
     items:
       - {title: Install, url: /install/}
+      - {title: Architecture, url: /architecture/}
       - {title: Releases, url: /releases/}
+  - title: Community
+    items:
       - {title: Sponsors, url: /sponsors/}
+      - {title: Contributors, url: /contributors/}
+      - {title: Contributing, url: /contributing/}
   - title: Source
     items:
       - {title: Theme on GitHub, url: "https://github.com/modootoday/jekyll-theme-modootoday"}
+      - {title: Changelog feed, url: /changelog.xml}
+      - {title: JSON feed, url: /feed.json}
 copyright: © Example Toolkit contributors
