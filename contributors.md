@@ -9,7 +9,7 @@ sections:
 
 Example Toolkit is maintained by volunteers. The figures and contributor cards above are read at build time from `_data/contributors.yml`.
 
-## Areas of stewardship
+### Areas of stewardship
 
 - **Parser and Resolver**: handling CommonMark edge cases, relative paths, and heading anchor slugs.
 - **Packaging and CI**: maintaining Ruby version compatibility, reproducible releases, and automated checks.

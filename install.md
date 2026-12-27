@@ -44,7 +44,7 @@ The command exits with status `0` when every local link, heading anchor, and ima
 
 ## How a check runs
 
-![Example Toolkit link and image checking pipeline: Markdown files feed Parser, Resolver, and Reporter](/assets/images/architecture.svg){: width="800" height="320" }
+![Example Toolkit link and image checking pipeline: Markdown files feed Parser, Resolver, and Reporter](/assets/images/architecture.svg)
 
 See the [Architecture overview](/architecture/) for details on each stage and how ignore rules behave.
 
