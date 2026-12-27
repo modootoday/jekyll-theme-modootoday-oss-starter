@@ -14,7 +14,7 @@ sources:
 
 Example Toolkit is intentionally small. Every check runs locally against the files on disk using four sequential stages so results stay reproducible across developer machines and CI runners.
 
-![Example Toolkit link and image checking pipeline: Markdown files feed Parser, Resolver, and Reporter](/assets/images/architecture.svg){: width="800" height="320" }
+![Example Toolkit link and image checking pipeline: Markdown files feed Parser, Resolver, and Reporter](/assets/images/architecture.svg)
 
 ## Stage 1: Input
 
