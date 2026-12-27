@@ -88,6 +88,8 @@ jobs:
           tar -xzf "$dl/$tarball" -C "$cli"
       - name: Check the built site
         run: ruby "$RUNNER_TEMP/mt-cli/exe/modootoday-check" . _site --twins
+      - name: Check search vector shard
+        run: ruby "$RUNNER_TEMP/mt-cli/exe/modootoday-stubs" . --search-vectors --check
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:

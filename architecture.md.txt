@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: architecture.md
+permalink: /architecture/index.md
+---
