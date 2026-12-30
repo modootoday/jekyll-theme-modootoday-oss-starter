@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="arch-title arch-desc">
+<svg text-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="arch-title arch-desc">
   <title id="arch-title">Example Toolkit check pipeline architecture</title>
   <desc id="arch-desc">Four-stage pipeline from Markdown files through Parser, Resolver, and Reporter producing terminal text, JSON output, and CI exit codes.</desc>
   <defs>
@@ -9,13 +9,13 @@
 
   <rect width="800" height="320" rx="12" fill="#f8f8f7" stroke="#d4d4d8" stroke-width="1.5"/>
 
-  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#b94a2c">EXAMPLE TOOLKIT PIPELINE</text>
+  <text x="40" y="42" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#b94a2c">EXAMPLE TOOLKIT PIPELINE</text>
   <text x="40" y="68" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#1c1917">From Markdown folder to deterministic CI status</text>
   <line x1="40" y1="84" x2="760" y2="84" stroke="#e4e4e7" stroke-width="1"/>
 
   <rect x="40" y="114" width="150" height="118" rx="8" fill="#ffffff" stroke="#1c1917" stroke-width="1.5"/>
   <rect x="40" y="114" width="150" height="6" rx="3" fill="#3f3f46"/>
-  <text x="56" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#71717a">01 INPUT</text>
+  <text x="56" y="146" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#71717a">01 INPUT</text>
   <text x="56" y="170" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Markdown Files</text>
   <text x="56" y="192" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">Docs, guides, README</text>
   <text x="56" y="210" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">and static assets</text>
@@ -24,7 +24,7 @@
 
   <rect x="226" y="114" width="154" height="118" rx="8" fill="#ffffff" stroke="#1c1917" stroke-width="1.5"/>
   <rect x="226" y="114" width="154" height="6" rx="3" fill="#b94a2c"/>
-  <text x="242" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#b94a2c">02 EXTRACT</text>
+  <text x="242" y="146" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#b94a2c">02 EXTRACT</text>
   <text x="242" y="170" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Parser</text>
   <text x="242" y="192" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">Links, images, ref defs</text>
   <text x="242" y="210" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">Skips fenced code</text>
@@ -33,7 +33,7 @@
 
   <rect x="416" y="114" width="154" height="118" rx="8" fill="#ffffff" stroke="#1c1917" stroke-width="1.5"/>
   <rect x="416" y="114" width="154" height="6" rx="3" fill="#b94a2c"/>
-  <text x="432" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#b94a2c">03 VERIFY</text>
+  <text x="432" y="146" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#b94a2c">03 VERIFY</text>
   <text x="432" y="170" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Resolver</text>
   <text x="432" y="192" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">Relative paths, trailing</text>
   <text x="432" y="210" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#52525b">slashes and anchors</text>
@@ -42,12 +42,12 @@
 
   <rect x="606" y="114" width="154" height="118" rx="8" fill="#1c1917" stroke="#1c1917" stroke-width="1.5"/>
   <rect x="606" y="114" width="154" height="6" rx="3" fill="#b94a2c"/>
-  <text x="622" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#f4a28c">04 OUTPUT</text>
+  <text x="622" y="146" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#f4a28c">04 OUTPUT</text>
   <text x="622" y="170" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Reporter</text>
   <text x="622" y="192" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#d4d4d8">Line text or --json</text>
   <text x="622" y="210" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" fill="#d4d4d8">Exit 0 clean, 1 error</text>
 
   <rect x="40" y="256" width="720" height="36" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
-  <text x="56" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#3f3f46">example-toolkit check docs/ --json</text>
-  <text x="744" y="279" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#71717a">offline-first | parallel file scan | zero external requests by default</text>
+  <text x="56" y="279" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" fill="#3f3f46">example-toolkit check docs/ --json</text>
+  <text x="744" y="279" text-anchor="end" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#71717a">offline-first | parallel file scan | zero external requests by default</text>
 </svg>
