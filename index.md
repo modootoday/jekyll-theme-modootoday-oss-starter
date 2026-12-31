@@ -14,6 +14,11 @@ hero:
   actions:
     - {label: Install, url: /install/}
     - {label: Architecture, url: /architecture/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Toolkit terminal output checking 1,024 Markdown files with zero broken links"
+    width: 960
+    height: 540
 ---
 ## Why Example Toolkit
 

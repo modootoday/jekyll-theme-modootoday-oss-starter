@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="oss-hero" shape-rendering="geometricPrecision">
+  <title id="oss-hero">Example Toolkit terminal output checking 1,024 Markdown files with zero broken links</title>
+  <rect x="1" y="1" width="958" height="538" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="38" y="34" width="884" height="398" rx="14" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <path d="M39 48a13 13 0 0 1 13-13h856a13 13 0 0 1 13 13v33H39z" fill="#1e293b"/>
+  <circle cx="66" cy="58" r="6" fill="#f87171"/>
+  <circle cx="88" cy="58" r="6" fill="#fbbf24"/>
+  <circle cx="110" cy="58" r="6" fill="#34d399"/>
+  <text x="480" y="63" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12.5" font-weight="600">example-toolkit check ./docs</text>
+
+  <text x="68" y="124" fill="#34d399" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15.5" font-weight="700">$</text>
+  <text x="88" y="124" fill="#f8fafc" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15.5">example-toolkit check docs/ --json</text>
+
+  <text x="68" y="170" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">[parser]   scanned 1,024 Markdown files</text>
+  <text x="68" y="202" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">[resolver] verified 4,812 links, 619 images, 932 anchors</text>
+  <text x="68" y="234" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">[offline]  zero external network requests</text>
+
+  <rect x="68" y="268" width="824" height="72" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="92" y="301" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">PASS  0 broken links · 0 missing images · exit 0</text>
+  <text x="92" y="325" fill="#a7f3d0" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12.5">completed in 0.94s using 4 parallel workers</text>
+
+  <text x="68" y="388" fill="#64748b" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13">{"files": 1024, "links": 4812, "images": 619, "errors": 0, "status": "ok"}</text>
+
+  <rect x="38" y="454" width="276" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="176" y="486" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700">1. Parser  ->  AST</text>
+  <rect x="342" y="454" width="276" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="480" y="486" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700">2. Resolver  ->  Graph</text>
+  <rect x="646" y="454" width="276" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="784" y="486" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700">3. Reporter  ->  CI JSON</text>
+</svg>
